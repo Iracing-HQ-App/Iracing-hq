@@ -84,6 +84,7 @@ Each championship and marquee event mirrors its real-world weekend format and hi
   - **Grand Prix & Formula Series:** Multiple Practice sessions (`FP1 / FP2 / FP3`), **F1-style knockout qualifying (`Q1 / Q2 / Q3`)**, and Grand Prix distance races.
   - **Endurance & Iconic Events:** *Le Mans 24h* features Wednesday/Thursday Night Practices + Sunset Hyperpole; *Bathurst 1000* features Practice + Qualifying + Top 10 Shootout; *Indy 500* features Fast Friday, 4-Lap Qualifying, and Carb Day.
 - **Combined vs. Split Sittings:** Practice runs separately (calibrating AI pace for the weekend). For Qualifying and Race, you can choose **Combined (Q + Race in one sitting)** or **Split (Quali now → Race later)** so you can qualify in one sitting and return another day to race with the exact grid preserved.
+- **Reverse-Grid Races:** Where a series uses a reverse grid, qualifying is run as a separate session from the race. Career HQ then sets up a separate race session, takes the qualifying results, and orders the grid according to the reverse-grid setup for that series.
 - **Real Historical Weather:** Every session across multi-day weekends pulls real historical weather matching that round's exact calendar date, circuit coordinates, and time of day (morning, afternoon, sunset, or night).
 
 ---
