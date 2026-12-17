@@ -1,0 +1,6702 @@
+[
+  {
+    "series_id": "scca_formula_vee",
+    "series_name": "SCCA Formula Vee",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "R",
+    "typical_rounds": 10,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 2500,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      142,
+      214,
+      215
+    ],
+    "rounds": [
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 3,
+        "day": 30,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 154,
+        "track_name": "Mid-Ohio Sports Car Course — Chicane",
+        "month": 5,
+        "day": 4,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 586,
+        "track_name": "Laguna Seca",
+        "month": 6,
+        "day": 8,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 434,
+        "track_name": "Watkins Glen Boot",
+        "month": 6,
+        "day": 22,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 465,
+        "track_name": "Virginia International Raceway — Full Course",
+        "month": 7,
+        "day": 6,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 95,
+        "track_name": "Sebring International",
+        "month": 8,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 448,
+        "track_name": "Indianapolis Motor Speedway — Road Course",
+        "month": 9,
+        "day": 7,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 46,
+        "track_name": "Barber Motorsports Park — Full Course",
+        "month": 10,
+        "day": 12,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "australian_formula_vee",
+    "series_name": "Australian Formula Vee Championship",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "R",
+    "typical_rounds": 7,
+    "race_format": "Tripleheader Sprint",
+    "race_length_label": "20 min",
+    "race_type": "time",
+    "race_value": 20.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 2000,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      142,
+      215
+    ],
+    "rounds": [
+      {
+        "track_id": 152,
+        "track_name": "Phillip Island Circuit",
+        "month": 3,
+        "day": 9,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 202,
+        "track_name": "Oran Park Raceway — Grand Prix",
+        "month": 4,
+        "day": 13,
+        "is_substitute": true,
+        "substitute_for": "Sydney Motorsport Park"
+      },
+      {
+        "track_id": 443,
+        "track_name": "Sandown International Motor Raceway",
+        "month": 4,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 439,
+        "track_name": "Winton Motor Raceway — National Circuit",
+        "month": 5,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "asia_pacific"
+  },
+  {
+    "series_id": "british_formula_ford",
+    "series_name": "British Formula Ford (FF1600)",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "D",
+    "typical_rounds": 10,
+    "race_format": "Tripleheader Sprint",
+    "race_length_label": "20 min",
+    "race_type": "time",
+    "race_value": 20.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 4000,
+    "champion_prize_usd": 25000,
+    "car_ids": [
+      163
+    ],
+    "rounds": [
+      {
+        "track_id": 146,
+        "track_name": "Brands Hatch Indy",
+        "month": 4,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 343,
+        "track_name": "Silverstone Circuit — National",
+        "month": 4,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 234,
+        "track_name": "Donington Park Racing Circuit — National",
+        "month": 5,
+        "day": 11,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 180,
+        "track_name": "Oulton Park International",
+        "month": 6,
+        "day": 8,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 297,
+        "track_name": "Snetterton 300",
+        "month": 6,
+        "day": 29,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 423,
+        "track_name": "Knockhill International",
+        "month": 8,
+        "day": 3,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 532,
+        "track_name": "Thruxton Circuit",
+        "month": 8,
+        "day": 31,
+        "is_substitute": true,
+        "substitute_for": "Croft Circuit"
+      },
+      {
+        "track_id": 527,
+        "track_name": "Cadwell Park",
+        "month": 10,
+        "day": 5,
+        "is_substitute": true,
+        "substitute_for": "Anglesey Circuit"
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "skip_barber_national",
+    "series_name": "Skip Barber National Championship",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "D",
+    "typical_rounds": 8,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 12000,
+    "champion_prize_usd": 100000,
+    "car_ids": [
+      1
+    ],
+    "rounds": [
+      {
+        "track_id": 352,
+        "track_name": "Lime Rock Park — Classic",
+        "month": 4,
+        "day": 6,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 586,
+        "track_name": "Laguna Seca",
+        "month": 4,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 465,
+        "track_name": "Virginia International Raceway — Full Course",
+        "month": 5,
+        "day": 4,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 5,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 229,
+        "track_name": "Circuit of the Americas — Grand Prix",
+        "month": 6,
+        "day": 15,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 95,
+        "track_name": "Sebring International",
+        "month": 7,
+        "day": 6,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 153,
+        "track_name": "Mid-Ohio Sports Car Course — Full Course",
+        "month": 8,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 220,
+        "track_name": "New Jersey Motorsports Park — Thunderbolt",
+        "month": 9,
+        "day": 14,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "fia_formula_4",
+    "series_name": "FIA Formula 4 (Italian / ADAC / US)",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "D",
+    "typical_rounds": 7,
+    "race_format": "Tripleheader Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 15000,
+    "champion_prize_usd": 150000,
+    "car_ids": [
+      148
+    ],
+    "rounds": [
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 3,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 266,
+        "track_name": "Imola",
+        "month": 4,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 523,
+        "track_name": "Spa-Francorchamps",
+        "month": 5,
+        "day": 25,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 403,
+        "track_name": "Red Bull Ring",
+        "month": 6,
+        "day": 22,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 259,
+        "track_name": "Nürburgring Grand-Prix-Strecke — Sprintstrecke",
+        "month": 7,
+        "day": 6,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 345,
+        "track_name": "Barcelona GP",
+        "month": 8,
+        "day": 3,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 501,
+        "track_name": "Misano World Circuit Marco Simoncelli — Grand Prix",
+        "month": 8,
+        "day": 31,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 485,
+        "track_name": "Zandvoort",
+        "month": 9,
+        "day": 28,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "active_years": [
+      2014,
+      2035
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "usf2000",
+    "series_name": "USF2000 Championship",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 8,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "45 min",
+    "race_type": "time",
+    "race_value": 45.0,
+    "points_system_label": "IndyCar",
+    "points_system_key": "indycar",
+    "season_entry_fee_usd": 18000,
+    "champion_prize_usd": 405000,
+    "car_ids": [
+      121
+    ],
+    "rounds": [
+      {
+        "track_id": 179,
+        "track_name": "Long Beach Street Circuit",
+        "month": 4,
+        "day": 20,
+        "is_substitute": true,
+        "substitute_for": "Streets of St. Petersburg"
+      },
+      {
+        "track_id": 153,
+        "track_name": "Mid-Ohio Sports Car Course — Full Course",
+        "month": 5,
+        "day": 11,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 448,
+        "track_name": "Indianapolis Motor Speedway — Road Course",
+        "month": 6,
+        "day": 15,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 6,
+        "day": 29,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 536,
+        "track_name": "Portland International Raceway — Full Circuit",
+        "month": 8,
+        "day": 3,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 232,
+        "track_name": "Lucas Oil Indianapolis Raceway Park — Oval",
+        "month": 8,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Oval Feature",
+            "race_type": "time",
+            "race_value": 45.0
+          }
+        ]
+      },
+      {
+        "track_id": 465,
+        "track_name": "Virginia International Raceway — Full Course",
+        "month": 9,
+        "day": 7,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 218,
+        "track_name": "Circuit Gilles Villeneuve",
+        "month": 10,
+        "day": 5,
+        "is_substitute": true,
+        "substitute_for": "Toronto Street Circuit"
+      }
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "eurocup_formula_renault",
+    "series_name": "Eurocup Formula Renault 2.0",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 10,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 16000,
+    "champion_prize_usd": 500000,
+    "car_ids": [
+      74
+    ],
+    "rounds": [
+      {
+        "track_id": 523,
+        "track_name": "Spa-Francorchamps",
+        "month": 3,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 3,
+        "day": 30,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 341,
+        "track_name": "Silverstone GP",
+        "month": 5,
+        "day": 4,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 250,
+        "track_name": "Nürburgring GP",
+        "month": 6,
+        "day": 8,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 413,
+        "track_name": "Hungaroring",
+        "month": 6,
+        "day": 22,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 345,
+        "track_name": "Barcelona GP",
+        "month": 7,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 463,
+        "track_name": "Magny-Cours",
+        "month": 8,
+        "day": 3,
+        "is_substitute": true,
+        "substitute_for": "Circuit Paul Ricard"
+      },
+      {
+        "track_id": 403,
+        "track_name": "Red Bull Ring",
+        "month": 8,
+        "day": 31,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 485,
+        "track_name": "Zandvoort",
+        "month": 10,
+        "day": 5,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "active_years": [
+      2006,
+      2020
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "indy_pro_2000",
+    "series_name": "Indy Pro 2000 Championship",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 9,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "45 min",
+    "race_type": "time",
+    "race_value": 45.0,
+    "points_system_label": "IndyCar",
+    "points_system_key": "indycar",
+    "season_entry_fee_usd": 22000,
+    "champion_prize_usd": 594000,
+    "car_ids": [
+      120
+    ],
+    "rounds": [
+      {
+        "track_id": 179,
+        "track_name": "Long Beach Street Circuit",
+        "month": 3,
+        "day": 23,
+        "is_substitute": true,
+        "substitute_for": "Streets of St. Petersburg"
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 4,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 153,
+        "track_name": "Mid-Ohio Sports Car Course — Full Course",
+        "month": 6,
+        "day": 1,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 448,
+        "track_name": "Indianapolis Motor Speedway — Road Course",
+        "month": 6,
+        "day": 15,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 218,
+        "track_name": "Circuit Gilles Villeneuve",
+        "month": 7,
+        "day": 20,
+        "is_substitute": true,
+        "substitute_for": "Toronto Street Circuit"
+      },
+      {
+        "track_id": 536,
+        "track_name": "Portland International Raceway — Full Circuit",
+        "month": 8,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 232,
+        "track_name": "Lucas Oil Indianapolis Raceway Park — Oval",
+        "month": 9,
+        "day": 28,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Oval Feature",
+            "race_type": "time",
+            "race_value": 45.0
+          }
+        ]
+      },
+      {
+        "track_id": 94,
+        "track_name": "The Milwaukee Mile",
+        "month": 11,
+        "day": 2,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Oval Feature",
+            "race_type": "time",
+            "race_value": 45.0
+          }
+        ]
+      }
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "fia_formula_3",
+    "series_name": "FIA Formula 3 Championship",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "B",
+    "typical_rounds": 10,
+    "race_format": "Doubleheader Sprint + Feature",
+    "race_length_label": "35 min / 45 min",
+    "race_type": "time",
+    "race_value": 40.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 35000,
+    "champion_prize_usd": 300000,
+    "car_ids": [
+      106,
+      178
+    ],
+    "rounds": [
+      {
+        "track_id": 523,
+        "track_name": "Spa-Francorchamps",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 341,
+        "track_name": "Silverstone GP",
+        "month": 3,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 4,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 179,
+        "track_name": "Long Beach Street Circuit",
+        "month": 5,
+        "day": 13,
+        "is_substitute": true,
+        "substitute_for": "Circuit de Monaco"
+      },
+      {
+        "track_id": 403,
+        "track_name": "Red Bull Ring",
+        "month": 6,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 345,
+        "track_name": "Barcelona GP",
+        "month": 7,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 413,
+        "track_name": "Hungaroring",
+        "month": 7,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 485,
+        "track_name": "Zandvoort",
+        "month": 8,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 229,
+        "track_name": "Circuit of the Americas — Grand Prix",
+        "month": 9,
+        "day": 12,
+        "is_substitute": true,
+        "substitute_for": "Bahrain International Circuit"
+      },
+      {
+        "track_id": 580,
+        "track_name": "Adelaide Street Circuit",
+        "month": 10,
+        "day": 19,
+        "is_substitute": true,
+        "substitute_for": "Albert Park Circuit"
+      }
+    ],
+    "active_years": [
+      2006,
+      2035
+    ],
+    "name_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2018,
+        "name": "FIA Formula 3 European Championship"
+      },
+      {
+        "start_year": 2019,
+        "end_year": 2035,
+        "name": "FIA Formula 3 Championship"
+      }
+    ],
+    "weekend_races": [
+      {
+        "label": "Sprint",
+        "race_type": "time",
+        "race_value": 35.0
+      },
+      {
+        "label": "Feature",
+        "race_type": "time",
+        "race_value": 45.0
+      }
+    ],
+    "default_race2_grid_mode": "reverse_top10",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Free Practice",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "global"
+  },
+  {
+    "series_id": "super_formula_lights",
+    "series_name": "Super Formula Lights",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "B",
+    "typical_rounds": 6,
+    "race_format": "Tripleheader Sprint",
+    "race_length_label": "35 min",
+    "race_type": "time",
+    "race_value": 35.0,
+    "points_system_label": "10-7-5-3-2-1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 20000,
+    "champion_prize_usd": 100000,
+    "car_ids": [
+      178
+    ],
+    "rounds": [
+      {
+        "track_id": 168,
+        "track_name": "Suzuka GP",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 444,
+        "track_name": "Fuji International Speedway — Grand Prix",
+        "month": 4,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 195,
+        "track_name": "Mobility Resort Motegi — Grand Prix",
+        "month": 5,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 324,
+        "track_name": "Tsukuba Circuit — 2000 Full",
+        "month": 7,
+        "day": 13,
+        "is_substitute": true,
+        "substitute_for": "Sportsland SUGO"
+      },
+      {
+        "track_id": 166,
+        "track_name": "Okayama Full",
+        "month": 9,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "asia_pacific"
+  },
+  {
+    "series_id": "world_series_formula_v8_35",
+    "series_name": "World Series Formula V8 3.5",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "B",
+    "typical_rounds": 9,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "40 min",
+    "race_type": "time",
+    "race_value": 40.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 30000,
+    "champion_prize_usd": 750000,
+    "car_ids": [
+      105
+    ],
+    "rounds": [
+      {
+        "track_id": 523,
+        "track_name": "Spa-Francorchamps",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 3,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 341,
+        "track_name": "Silverstone GP",
+        "month": 4,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 250,
+        "track_name": "Nürburgring GP",
+        "month": 5,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 475,
+        "track_name": "MotorLand Aragón — Grand Prix",
+        "month": 6,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 463,
+        "track_name": "Magny-Cours",
+        "month": 7,
+        "day": 27,
+        "is_substitute": true,
+        "substitute_for": "Circuit Paul Ricard"
+      },
+      {
+        "track_id": 473,
+        "track_name": "Circuito de Jerez - Ángel Nieto — Grand Prix",
+        "month": 8,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 413,
+        "track_name": "Hungaroring",
+        "month": 9,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 403,
+        "track_name": "Red Bull Ring",
+        "month": 10,
+        "day": 12,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "active_years": [
+      2006,
+      2017
+    ],
+    "name_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2015,
+        "name": "Formula Renault 3.5 Series"
+      },
+      {
+        "start_year": 2016,
+        "end_year": 2017,
+        "name": "World Series Formula V8 3.5"
+      }
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "indy_nxt",
+    "series_name": "Indy NXT (Indy Lights)",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "B",
+    "typical_rounds": 14,
+    "race_format": "Single Sprint",
+    "race_length_label": "55 min",
+    "race_type": "time",
+    "race_value": 55.0,
+    "points_system_label": "IndyCar",
+    "points_system_key": "indycar",
+    "season_entry_fee_usd": 35000,
+    "champion_prize_usd": 850000,
+    "car_ids": [
+      205
+    ],
+    "rounds": [
+      {
+        "track_id": 448,
+        "track_name": "Indianapolis Motor Speedway — Road Course",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 179,
+        "track_name": "Long Beach Street Circuit",
+        "month": 3,
+        "day": 17,
+        "is_substitute": true,
+        "substitute_for": "Streets of St. Petersburg"
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 4,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 153,
+        "track_name": "Mid-Ohio Sports Car Course — Full Course",
+        "month": 5,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 586,
+        "track_name": "Laguna Seca",
+        "month": 6,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 560,
+        "track_name": "World Wide Technology Raceway (Gateway) — Oval",
+        "month": 7,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 536,
+        "track_name": "Portland International Raceway — Full Circuit",
+        "month": 8,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 169,
+        "track_name": "Iowa Speedway - Oval - 2011",
+        "month": 9,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 46,
+        "track_name": "Barber Motorsports Park — Full Course",
+        "month": 10,
+        "day": 12,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "super_formula",
+    "series_name": "Super Formula Championship",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "A",
+    "typical_rounds": 7,
+    "race_format": "Single Sprint",
+    "race_length_label": "70 min",
+    "race_type": "time",
+    "race_value": 70.0,
+    "points_system_label": "20-15-11-8-6-5-4-3-2-1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 45000,
+    "champion_prize_usd": 350000,
+    "car_ids": [
+      171,
+      172
+    ],
+    "rounds": [
+      {
+        "track_id": 168,
+        "track_name": "Suzuka GP",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 444,
+        "track_name": "Fuji International Speedway — Grand Prix",
+        "month": 4,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 195,
+        "track_name": "Mobility Resort Motegi — Grand Prix",
+        "month": 5,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 324,
+        "track_name": "Tsukuba Circuit — 2000 Full",
+        "month": 7,
+        "day": 13,
+        "is_substitute": true,
+        "substitute_for": "Sportsland SUGO"
+      },
+      {
+        "track_id": 166,
+        "track_name": "Okayama Full",
+        "month": 9,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "active_years": [
+      2006,
+      2035
+    ],
+    "is_historic": false,
+    "name_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2012,
+        "name": "Formula Nippon"
+      },
+      {
+        "start_year": 2013,
+        "end_year": 2035,
+        "name": "Super Formula Championship"
+      }
+    ],
+    "car_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2022,
+        "car_ids": [
+          171,
+          172
+        ],
+        "is_proxy": true,
+        "proxy_note": "Era proxy chassis (Dallara SF23)"
+      },
+      {
+        "start_year": 2023,
+        "end_year": 2035,
+        "car_ids": [
+          171,
+          172
+        ],
+        "is_proxy": false
+      }
+    ],
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 60,
+        "skippable": true
+      },
+      {
+        "key": "q1",
+        "label": "Q1",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 15,
+        "cutoff": 12
+      },
+      {
+        "key": "q2",
+        "label": "Q2",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 10
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "asia_pacific"
+  },
+  {
+    "series_id": "ntt_indycar",
+    "series_name": "NTT IndyCar Series",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "A",
+    "typical_rounds": 17,
+    "race_format": "Single Sprint",
+    "race_length_label": "200 mi",
+    "race_type": "distance",
+    "race_value": 200.0,
+    "points_system_label": "IndyCar",
+    "points_system_key": "indycar",
+    "season_entry_fee_usd": 75000,
+    "champion_prize_usd": 1000000,
+    "car_ids": [
+      99
+    ],
+    "rounds": [
+      {
+        "track_id": 448,
+        "track_name": "Indianapolis Motor Speedway — Road Course",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 179,
+        "track_name": "Long Beach Street Circuit",
+        "month": 3,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 4,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 586,
+        "track_name": "Laguna Seca",
+        "month": 5,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 153,
+        "track_name": "Mid-Ohio Sports Car Course — Full Course",
+        "month": 6,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 46,
+        "track_name": "Barber Motorsports Park — Full Course",
+        "month": 7,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 560,
+        "track_name": "World Wide Technology Raceway (Gateway) — Oval",
+        "month": 8,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 94,
+        "track_name": "The Milwaukee Mile",
+        "month": 9,
+        "day": 12,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 218,
+        "track_name": "Circuit Gilles Villeneuve",
+        "month": 10,
+        "day": 19,
+        "is_substitute": true,
+        "substitute_for": "Toronto Street Circuit"
+      }
+    ],
+    "active_years": [
+      2006,
+      2035
+    ],
+    "is_historic": false,
+    "car_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2011,
+        "car_ids": [
+          29
+        ],
+        "is_proxy": false
+      },
+      {
+        "start_year": 2012,
+        "end_year": 2017,
+        "car_ids": [
+          57
+        ],
+        "is_proxy": false
+      },
+      {
+        "start_year": 2018,
+        "end_year": 2035,
+        "car_ids": [
+          99
+        ],
+        "is_proxy": false
+      }
+    ],
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 60,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "q1",
+        "label": "Q1",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 15,
+        "cutoff": 12
+      },
+      {
+        "key": "q2",
+        "label": "Fast 12",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 10,
+        "cutoff": 6
+      },
+      {
+        "key": "q3",
+        "label": "Fast Six",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 6
+      },
+      {
+        "key": "fp3",
+        "label": "Warmup",
+        "kind": "practice",
+        "day_offset": 0,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "fia_formula_one",
+    "series_name": "FIA Formula One World Championship",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "A",
+    "typical_rounds": 24,
+    "race_format": "Single Sprint",
+    "race_length_label": "190 mi",
+    "race_type": "distance",
+    "race_value": 190.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 316000,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      33,
+      145,
+      161,
+      129
+    ],
+    "rounds": [
+      {
+        "track_id": 523,
+        "track_name": "Spa-Francorchamps",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 3,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 341,
+        "track_name": "Silverstone GP",
+        "month": 4,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 179,
+        "track_name": "Long Beach Street Circuit",
+        "month": 5,
+        "day": 13,
+        "is_substitute": true,
+        "substitute_for": "Circuit de Monaco"
+      },
+      {
+        "track_id": 168,
+        "track_name": "Suzuka GP",
+        "month": 6,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 229,
+        "track_name": "Circuit of the Americas — Grand Prix",
+        "month": 7,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 212,
+        "track_name": "Interlagos",
+        "month": 7,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 218,
+        "track_name": "Circuit Gilles Villeneuve",
+        "month": 8,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 345,
+        "track_name": "Barcelona GP",
+        "month": 9,
+        "day": 12,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 403,
+        "track_name": "Red Bull Ring",
+        "month": 10,
+        "day": 19,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "active_years": [
+      2006,
+      2035
+    ],
+    "is_historic": false,
+    "car_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2014,
+        "car_ids": [
+          33
+        ],
+        "is_proxy": false
+      },
+      {
+        "start_year": 2015,
+        "end_year": 2020,
+        "car_ids": [
+          71
+        ],
+        "is_proxy": false
+      },
+      {
+        "start_year": 2021,
+        "end_year": 2021,
+        "car_ids": [
+          145
+        ],
+        "is_proxy": false
+      },
+      {
+        "start_year": 2022,
+        "end_year": 2035,
+        "car_ids": [
+          161
+        ],
+        "is_proxy": false
+      }
+    ],
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 60,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Late afternoon — 16:30",
+        "length_min": 60,
+        "skippable": true
+      },
+      {
+        "key": "fp3",
+        "label": "FP3",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 60,
+        "skippable": true
+      },
+      {
+        "key": "q1",
+        "label": "Q1",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 18,
+        "cutoff": 15
+      },
+      {
+        "key": "q2",
+        "label": "Q2",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 15,
+        "cutoff": 10
+      },
+      {
+        "key": "q3",
+        "label": "Q3",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 12
+      },
+      {
+        "key": "race",
+        "label": "Grand Prix",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "global"
+  },
+  {
+    "series_id": "caterham_academy_uk",
+    "series_name": "Caterham Academy UK",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "R",
+    "typical_rounds": 7,
+    "race_format": "Single Sprint",
+    "race_length_label": "20 min",
+    "race_type": "time",
+    "race_value": 20.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 7500,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      217,
+      218
+    ],
+    "rounds": [
+      {
+        "track_id": 146,
+        "track_name": "Brands Hatch Indy",
+        "month": 3,
+        "day": 9,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 234,
+        "track_name": "Donington Park Racing Circuit — National",
+        "month": 4,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 180,
+        "track_name": "Oulton Park International",
+        "month": 5,
+        "day": 4,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 297,
+        "track_name": "Snetterton 300",
+        "month": 6,
+        "day": 1,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 343,
+        "track_name": "Silverstone Circuit — National",
+        "month": 6,
+        "day": 22,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 532,
+        "track_name": "Thruxton Circuit",
+        "month": 7,
+        "day": 13,
+        "is_substitute": true,
+        "substitute_for": "Croft Circuit"
+      },
+      {
+        "track_id": 527,
+        "track_name": "Cadwell Park",
+        "month": 8,
+        "day": 17,
+        "is_substitute": true,
+        "substitute_for": "Anglesey Circuit"
+      }
+    ],
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "caterham_420r_cup",
+    "series_name": "Caterham 420R Cup",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 7,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "20 min",
+    "race_type": "time",
+    "race_value": 20.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 6000,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      218
+    ],
+    "rounds": [
+      {
+        "track_id": 146,
+        "track_name": "Brands Hatch Indy",
+        "month": 4,
+        "day": 6,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 234,
+        "track_name": "Donington Park Racing Circuit — National",
+        "month": 5,
+        "day": 4,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 180,
+        "track_name": "Oulton Park International",
+        "month": 5,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 297,
+        "track_name": "Snetterton 300",
+        "month": 6,
+        "day": 22,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 341,
+        "track_name": "Silverstone GP",
+        "month": 7,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 423,
+        "track_name": "Knockhill International",
+        "month": 8,
+        "day": 31,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 527,
+        "track_name": "Cadwell Park",
+        "month": 9,
+        "day": 28,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "scca_spec_racer_ford",
+    "series_name": "SCCA Spec Racer Ford (U.S. Majors Tour)",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "R",
+    "typical_rounds": 10,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 3500,
+    "champion_prize_usd": 1500,
+    "car_ids": [
+      23,
+      142
+    ],
+    "rounds": [
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 4,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 154,
+        "track_name": "Mid-Ohio Sports Car Course — Chicane",
+        "month": 5,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 586,
+        "track_name": "Laguna Seca",
+        "month": 6,
+        "day": 15,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 434,
+        "track_name": "Watkins Glen Boot",
+        "month": 7,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 465,
+        "track_name": "Virginia International Raceway — Full Course",
+        "month": 8,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 95,
+        "track_name": "Sebring International",
+        "month": 9,
+        "day": 7,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 192,
+        "track_name": "Daytona Road",
+        "month": 10,
+        "day": 5,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 46,
+        "track_name": "Barber Motorsports Park — Full Course",
+        "month": 11,
+        "day": 2,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "imsa_mx5_cup",
+    "series_name": "IMSA MX-5 Cup",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "D",
+    "typical_rounds": 7,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "45 min",
+    "race_type": "time",
+    "race_value": 45.0,
+    "points_system_label": "IMSA",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 10000,
+    "champion_prize_usd": 250000,
+    "car_ids": [
+      34,
+      67
+    ],
+    "rounds": [
+      {
+        "track_id": 192,
+        "track_name": "Daytona Road",
+        "month": 4,
+        "day": 6,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 95,
+        "track_name": "Sebring International",
+        "month": 5,
+        "day": 11,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 586,
+        "track_name": "Laguna Seca",
+        "month": 6,
+        "day": 1,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 153,
+        "track_name": "Mid-Ohio Sports Car Course — Full Course",
+        "month": 6,
+        "day": 29,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 7,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 465,
+        "track_name": "Virginia International Raceway — Full Course",
+        "month": 8,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 448,
+        "track_name": "Indianapolis Motor Speedway — Road Course",
+        "month": 9,
+        "day": 7,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 127,
+        "track_name": "Road Atlanta",
+        "month": 10,
+        "day": 5,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice 1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "Practice 2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "toyota_gr_cup_na",
+    "series_name": "Toyota GR Cup North America",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "D",
+    "typical_rounds": 7,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "45 min",
+    "race_type": "time",
+    "race_value": 45.0,
+    "points_system_label": "25-18-15-12-10-8-6-4-2-1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 12000,
+    "champion_prize_usd": 100000,
+    "car_ids": [
+      160
+    ],
+    "rounds": [
+      {
+        "track_id": 229,
+        "track_name": "Circuit of the Americas — Grand Prix",
+        "month": 3,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 570,
+        "track_name": "Sonoma Raceway — Sportscar",
+        "month": 4,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 465,
+        "track_name": "Virginia International Raceway — Full Course",
+        "month": 5,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 6,
+        "day": 22,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 95,
+        "track_name": "Sebring International",
+        "month": 7,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 46,
+        "track_name": "Barber Motorsports Park — Full Course",
+        "month": 8,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 448,
+        "track_name": "Indianapolis Motor Speedway — Road Course",
+        "month": 9,
+        "day": 7,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice 1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "Practice 2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "renault_clio_cup_europe",
+    "series_name": "Renault Clio Cup Europe",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "D",
+    "typical_rounds": 9,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "25-18-15-12-10-8-6-4-2-1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 11800,
+    "champion_prize_usd": 52000,
+    "car_ids": [
+      162
+    ],
+    "rounds": [
+      {
+        "track_id": 523,
+        "track_name": "Spa-Francorchamps",
+        "month": 3,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 4,
+        "day": 6,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 463,
+        "track_name": "Magny-Cours",
+        "month": 5,
+        "day": 11,
+        "is_substitute": true,
+        "substitute_for": "Circuit Paul Ricard"
+      },
+      {
+        "track_id": 345,
+        "track_name": "Barcelona GP",
+        "month": 6,
+        "day": 8,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 390,
+        "track_name": "Hockenheim GP",
+        "month": 7,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 501,
+        "track_name": "Misano World Circuit Marco Simoncelli — Grand Prix",
+        "month": 8,
+        "day": 3,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 509,
+        "track_name": "Algarve International Circuit — Grand Prix",
+        "month": 8,
+        "day": 24,
+        "is_substitute": true,
+        "substitute_for": "Autódromo do Estoril"
+      }
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "bmw_m2_cup",
+    "series_name": "BMW M2 Cup",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "D",
+    "typical_rounds": 6,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "25-18-15-12-10-8-6-4-2-1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 15000,
+    "champion_prize_usd": 184000,
+    "car_ids": [
+      195
+    ],
+    "rounds": [
+      {
+        "track_id": 259,
+        "track_name": "Nürburgring Grand-Prix-Strecke — Sprintstrecke",
+        "month": 3,
+        "day": 2,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 390,
+        "track_name": "Hockenheim GP",
+        "month": 3,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 449,
+        "track_name": "Motorsport Arena Oschersleben — Grand Prix",
+        "month": 4,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 403,
+        "track_name": "Red Bull Ring",
+        "month": 5,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 485,
+        "track_name": "Zandvoort",
+        "month": 6,
+        "day": 22,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "ford_mustang_challenge",
+    "series_name": "Ford Mustang Challenge",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 6,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "45 min",
+    "race_type": "time",
+    "race_value": 45.0,
+    "points_system_label": "IMSA",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 14000,
+    "champion_prize_usd": 100000,
+    "car_ids": [
+      27,
+      30
+    ],
+    "rounds": [
+      {
+        "track_id": 153,
+        "track_name": "Mid-Ohio Sports Car Course — Full Course",
+        "month": 4,
+        "day": 6,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 434,
+        "track_name": "Watkins Glen Boot",
+        "month": 5,
+        "day": 4,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 6,
+        "day": 8,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 229,
+        "track_name": "Circuit of the Americas — Grand Prix",
+        "month": 7,
+        "day": 6,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 448,
+        "track_name": "Indianapolis Motor Speedway — Road Course",
+        "month": 7,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 95,
+        "track_name": "Sebring International",
+        "month": 8,
+        "day": 31,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice 1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "Practice 2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "radical_cup",
+    "series_name": "Radical Cup (UK & North America)",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 6,
+    "race_format": "Tripleheader Sprint",
+    "race_length_label": "40 min",
+    "race_type": "time",
+    "race_value": 40.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 14000,
+    "champion_prize_usd": 20000,
+    "car_ids": [
+      149
+    ],
+    "rounds": [
+      {
+        "track_id": 341,
+        "track_name": "Silverstone GP",
+        "month": 3,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 145,
+        "track_name": "Brands Hatch GP",
+        "month": 4,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 233,
+        "track_name": "Donington Park GP",
+        "month": 5,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 6,
+        "day": 15,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 229,
+        "track_name": "Circuit of the Americas — Grand Prix",
+        "month": 7,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 586,
+        "track_name": "Laguna Seca",
+        "month": 8,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 46,
+        "track_name": "Barber Motorsports Park — Full Course",
+        "month": 9,
+        "day": 14,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 95,
+        "track_name": "Sebring International",
+        "month": 10,
+        "day": 19,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice 1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "Practice 2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "global"
+  },
+  {
+    "series_id": "porsche_mobil1_supercup",
+    "series_name": "Porsche Mobil 1 Supercup",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "B",
+    "typical_rounds": 8,
+    "race_format": "Single Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "25-20-17-14-12-10-9-8-7-6-5-4-3-2-1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 45000,
+    "champion_prize_usd": 95000,
+    "car_ids": [
+      208
+    ],
+    "rounds": [
+      {
+        "track_id": 179,
+        "track_name": "Long Beach Street Circuit",
+        "month": 3,
+        "day": 10,
+        "is_substitute": true,
+        "substitute_for": "Circuit de Monaco"
+      },
+      {
+        "track_id": 523,
+        "track_name": "Spa-Francorchamps",
+        "month": 4,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 5,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 341,
+        "track_name": "Silverstone GP",
+        "month": 6,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 403,
+        "track_name": "Red Bull Ring",
+        "month": 7,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 345,
+        "track_name": "Barcelona GP",
+        "month": 8,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 413,
+        "track_name": "Hungaroring",
+        "month": 9,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 485,
+        "track_name": "Zandvoort",
+        "month": 10,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "car_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2020,
+        "car_ids": [
+          88
+        ],
+        "is_proxy": false
+      },
+      {
+        "start_year": 2021,
+        "end_year": 2024,
+        "car_ids": [
+          143
+        ],
+        "is_proxy": false
+      },
+      {
+        "start_year": 2025,
+        "end_year": 2035,
+        "car_ids": [
+          208
+        ],
+        "is_proxy": false
+      }
+    ],
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Free Practice",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "ferrari_challenge",
+    "series_name": "Ferrari Challenge Trofeo Pirelli",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "B",
+    "typical_rounds": 7,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "15-12-10-8-6-4-2-1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 50000,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      203
+    ],
+    "rounds": [
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 523,
+        "track_name": "Spa-Francorchamps",
+        "month": 4,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 498,
+        "track_name": "Autodromo Internazionale del Mugello — Grand Prix",
+        "month": 5,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 266,
+        "track_name": "Imola",
+        "month": 6,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 229,
+        "track_name": "Circuit of the Americas — Grand Prix",
+        "month": 7,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 586,
+        "track_name": "Laguna Seca",
+        "month": 8,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 192,
+        "track_name": "Daytona Road",
+        "month": 9,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 501,
+        "track_name": "Misano World Circuit Marco Simoncelli — Grand Prix",
+        "month": 10,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "global"
+  },
+  {
+    "series_id": "tcr_world_tour",
+    "series_name": "TCR World Tour",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "B",
+    "typical_rounds": 8,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "30-25-22-20-18-16-14-12-10-8-6-4-3-2-1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 70000,
+    "champion_prize_usd": 50000,
+    "car_ids": [
+      112,
+      146,
+      147,
+      153,
+      195,
+      210,
+      216
+    ],
+    "rounds": [
+      {
+        "track_id": 219,
+        "track_name": "Mount Panorama (Bathurst)",
+        "month": 3,
+        "day": 10,
+        "is_substitute": true,
+        "substitute_for": "Guia Circuit (Macau)"
+      },
+      {
+        "track_id": 523,
+        "track_name": "Spa-Francorchamps",
+        "month": 4,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 498,
+        "track_name": "Autodromo Internazionale del Mugello — Grand Prix",
+        "month": 5,
+        "day": 24,
+        "is_substitute": true,
+        "substitute_for": "Autodromo Vallelunga"
+      },
+      {
+        "track_id": 413,
+        "track_name": "Hungaroring",
+        "month": 7,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 212,
+        "track_name": "Interlagos",
+        "month": 8,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 509,
+        "track_name": "Algarve International Circuit — Grand Prix",
+        "month": 9,
+        "day": 16,
+        "is_substitute": true,
+        "substitute_for": "Circuit Mohammed VI"
+      },
+      {
+        "track_id": 166,
+        "track_name": "Okayama Full",
+        "month": 10,
+        "day": 23,
+        "is_substitute": true,
+        "substitute_for": "Zhuhai International Circuit"
+      }
+    ],
+    "default_race2_grid_mode": "reverse_top10",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "global"
+  },
+  {
+    "series_id": "repco_supercars",
+    "series_name": "Repco Supercars Championship",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "A",
+    "typical_rounds": 14,
+    "race_format": "Mixed Sprint + Endurance",
+    "race_length_label": "150 km / 1000 km",
+    "race_type": "distance",
+    "race_value": 93.2,
+    "points_system_label": "Supercars",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 85000,
+    "champion_prize_usd": 350000,
+    "car_ids": [
+      190,
+      192
+    ],
+    "rounds": [
+      {
+        "track_id": 219,
+        "track_name": "Mount Panorama (Bathurst)",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Bathurst Endurance",
+            "race_type": "distance",
+            "race_value": 310.0
+          }
+        ],
+        "weekend_schedule": [
+          {
+            "key": "fp1",
+            "label": "FP1",
+            "kind": "practice",
+            "day_offset": -3,
+            "tod": "Late morning — 11:00",
+            "length_min": 60,
+            "skippable": true
+          },
+          {
+            "key": "fp2",
+            "label": "FP2",
+            "kind": "practice",
+            "day_offset": -2,
+            "tod": "Morning — 09:00",
+            "length_min": 60,
+            "skippable": true
+          },
+          {
+            "key": "fp3",
+            "label": "FP3",
+            "kind": "practice",
+            "day_offset": -2,
+            "tod": "Afternoon — 14:00",
+            "length_min": 60,
+            "skippable": true
+          },
+          {
+            "key": "q1",
+            "label": "Qualifying",
+            "kind": "qualifying",
+            "day_offset": -2,
+            "tod": "Late afternoon — 16:30",
+            "length_min": 30,
+            "cutoff": 10
+          },
+          {
+            "key": "fp4",
+            "label": "FP4",
+            "kind": "practice",
+            "day_offset": -1,
+            "tod": "Morning — 09:00",
+            "length_min": 60,
+            "skippable": true
+          },
+          {
+            "key": "shootout",
+            "label": "Top 10 Shootout",
+            "kind": "qualifying",
+            "day_offset": -1,
+            "tod": "Late afternoon — 16:30",
+            "length_min": 20
+          },
+          {
+            "key": "race",
+            "label": "Bathurst Endurance",
+            "kind": "race",
+            "day_offset": 0,
+            "tod": "Late morning — 11:00"
+          }
+        ]
+      },
+      {
+        "track_id": 580,
+        "track_name": "Adelaide Street Circuit",
+        "month": 3,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Race 1",
+            "race_type": "distance",
+            "race_value": 93.2
+          },
+          {
+            "label": "Race 2",
+            "race_type": "distance",
+            "race_value": 93.2
+          }
+        ]
+      },
+      {
+        "track_id": 152,
+        "track_name": "Phillip Island Circuit",
+        "month": 5,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Race 1",
+            "race_type": "distance",
+            "race_value": 93.2
+          },
+          {
+            "label": "Race 2",
+            "race_type": "distance",
+            "race_value": 93.2
+          }
+        ]
+      },
+      {
+        "track_id": 443,
+        "track_name": "Sandown International Motor Raceway",
+        "month": 6,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Sandown Endurance",
+            "race_type": "distance",
+            "race_value": 186.4
+          }
+        ]
+      },
+      {
+        "track_id": 202,
+        "track_name": "Oran Park Raceway — Grand Prix",
+        "month": 8,
+        "day": 16,
+        "is_substitute": true,
+        "substitute_for": "Sydney Motorsport Park",
+        "weekend_races": [
+          {
+            "label": "Race 1",
+            "race_type": "distance",
+            "race_value": 93.2
+          },
+          {
+            "label": "Race 2",
+            "race_type": "distance",
+            "race_value": 93.2
+          }
+        ]
+      },
+      {
+        "track_id": 439,
+        "track_name": "Winton Motor Raceway — National Circuit",
+        "month": 9,
+        "day": 23,
+        "is_substitute": true,
+        "substitute_for": "Hidden Valley Raceway",
+        "weekend_races": [
+          {
+            "label": "Race 1",
+            "race_type": "distance",
+            "race_value": 93.2
+          },
+          {
+            "label": "Race 2",
+            "race_type": "distance",
+            "race_value": 93.2
+          }
+        ]
+      }
+    ],
+    "car_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2022,
+        "car_ids": [
+          117,
+          118
+        ],
+        "is_proxy": false
+      },
+      {
+        "start_year": 2023,
+        "end_year": 2035,
+        "car_ids": [
+          190,
+          192
+        ],
+        "is_proxy": false
+      }
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Late morning — 11:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "q1",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 15,
+        "cutoff": 10
+      },
+      {
+        "key": "shootout",
+        "label": "Top 10 Shootout",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "asia_pacific"
+  },
+  {
+    "series_id": "stock_car_pro_series",
+    "series_name": "Stock Car Pro Series (Brasil)",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "A",
+    "typical_rounds": 12,
+    "race_format": "Doubleheader Sprint + Feature",
+    "race_length_label": "30 min / 50 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "30-26-22-19-17-15...",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 40000,
+    "champion_prize_usd": 100000,
+    "car_ids": [
+      151,
+      152
+    ],
+    "rounds": [
+      {
+        "track_id": 212,
+        "track_name": "Interlagos",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 515,
+        "track_name": "Circuito de Navarra — Speed Circuit",
+        "month": 4,
+        "day": 17,
+        "is_substitute": true,
+        "substitute_for": "Autódromo Internacional Ayrton Senna (Goiânia)"
+      },
+      {
+        "track_id": 451,
+        "track_name": "Rudskogen Motorsenter",
+        "month": 5,
+        "day": 24,
+        "is_substitute": true,
+        "substitute_for": "Autódromo Internacional de Curitiba"
+      },
+      {
+        "track_id": 473,
+        "track_name": "Circuito de Jerez - Ángel Nieto — Grand Prix",
+        "month": 7,
+        "day": 13,
+        "is_substitute": true,
+        "substitute_for": "Autódromo Velocitta"
+      },
+      {
+        "track_id": 449,
+        "track_name": "Motorsport Arena Oschersleben — Grand Prix",
+        "month": 8,
+        "day": 20,
+        "is_substitute": true,
+        "substitute_for": "Autódromo de Cascavel"
+      },
+      {
+        "track_id": 489,
+        "track_name": "Circuit de Lédenon",
+        "month": 9,
+        "day": 27,
+        "is_substitute": true,
+        "substitute_for": "Autódromo Internacional de Tarumã"
+      }
+    ],
+    "weekend_races": [
+      {
+        "label": "Sprint",
+        "race_type": "time",
+        "race_value": 30.0
+      },
+      {
+        "label": "Feature",
+        "race_type": "time",
+        "race_value": 50.0
+      }
+    ],
+    "default_race2_grid_mode": "reverse_top10",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "global"
+  },
+  {
+    "series_id": "nascar_whelen_euro",
+    "series_name": "NASCAR Whelen Euro Series",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 6,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "NASCAR",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 28000,
+    "champion_prize_usd": 50000,
+    "car_ids": [
+      213
+    ],
+    "rounds": [
+      {
+        "track_id": 199,
+        "track_name": "Zolder",
+        "month": 3,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 146,
+        "track_name": "Brands Hatch Indy",
+        "month": 4,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 475,
+        "track_name": "MotorLand Aragón — Grand Prix",
+        "month": 5,
+        "day": 18,
+        "is_substitute": true,
+        "substitute_for": "Valencia (Circuit Ricardo Tormo)"
+      },
+      {
+        "track_id": 451,
+        "track_name": "Rudskogen Motorsenter",
+        "month": 6,
+        "day": 8,
+        "is_substitute": true,
+        "substitute_for": "Autodrom Most"
+      },
+      {
+        "track_id": 449,
+        "track_name": "Motorsport Arena Oschersleben — Grand Prix",
+        "month": 7,
+        "day": 6,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "gt4_european_series",
+    "series_name": "GT4 European Series",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 6,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "60 min",
+    "race_type": "time",
+    "race_value": 60.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 32000,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      119,
+      122,
+      135,
+      150,
+      157,
+      189,
+      204
+    ],
+    "rounds": [
+      {
+        "track_id": 525,
+        "track_name": "Circuit de Spa-Francorchamps — Endurance",
+        "month": 3,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 4,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 255,
+        "track_name": "Nürburgring Grand-Prix-Strecke — BES/WEC",
+        "month": 5,
+        "day": 4,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 463,
+        "track_name": "Magny-Cours",
+        "month": 5,
+        "day": 18,
+        "is_substitute": true,
+        "substitute_for": "Circuit Paul Ricard"
+      },
+      {
+        "track_id": 345,
+        "track_name": "Barcelona GP",
+        "month": 6,
+        "day": 15,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 501,
+        "track_name": "Misano World Circuit Marco Simoncelli — Grand Prix",
+        "month": 7,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 390,
+        "track_name": "Hockenheim GP",
+        "month": 8,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Free Practice",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Late morning — 11:00",
+        "length_min": 60,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "Pre-Qualifying",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 60,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "imsa_michelin_pilot",
+    "series_name": "IMSA Michelin Pilot Challenge",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 10,
+    "race_format": "Endurance",
+    "race_length_label": "2h / 4h",
+    "race_type": "time",
+    "race_value": 120.0,
+    "points_system_label": "IMSA",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 35000,
+    "champion_prize_usd": 50000,
+    "car_ids": [
+      112,
+      119,
+      122,
+      135,
+      146,
+      147,
+      150,
+      153,
+      157,
+      189,
+      204,
+      210
+    ],
+    "rounds": [
+      {
+        "track_id": 192,
+        "track_name": "Daytona Road",
+        "month": 3,
+        "day": 30,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 95,
+        "track_name": "Sebring International",
+        "month": 5,
+        "day": 4,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 434,
+        "track_name": "Watkins Glen Boot",
+        "month": 5,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 6,
+        "day": 22,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 127,
+        "track_name": "Road Atlanta",
+        "month": 7,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 465,
+        "track_name": "Virginia International Raceway — Full Course",
+        "month": 8,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 586,
+        "track_name": "Laguna Seca",
+        "month": 9,
+        "day": 7,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 144,
+        "track_name": "Canadian Tire Motorsports Park",
+        "month": 9,
+        "day": 28,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 90,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 90,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "gt_world_challenge_europe",
+    "series_name": "GT World Challenge Europe",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "B",
+    "typical_rounds": 10,
+    "race_format": "Mixed Sprint + Endurance",
+    "race_length_label": "60 min / 3h–24h",
+    "race_type": "time",
+    "race_value": 60.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 65000,
+    "champion_prize_usd": 100000,
+    "car_ids": [
+      59,
+      119,
+      132,
+      133,
+      144,
+      146,
+      156,
+      169,
+      173,
+      176,
+      184,
+      185,
+      188,
+      194,
+      195,
+      206,
+      208,
+      216,
+      220
+    ],
+    "rounds": [
+      {
+        "track_id": 525,
+        "track_name": "Circuit de Spa-Francorchamps — Endurance",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Endurance",
+            "race_type": "time",
+            "race_value": 120.0
+          }
+        ]
+      },
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 4,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Endurance",
+            "race_type": "time",
+            "race_value": 120.0
+          }
+        ]
+      },
+      {
+        "track_id": 463,
+        "track_name": "Magny-Cours",
+        "month": 5,
+        "day": 24,
+        "is_substitute": true,
+        "substitute_for": "Circuit Paul Ricard",
+        "weekend_races": [
+          {
+            "label": "Sprint R1",
+            "race_type": "time",
+            "race_value": 60.0
+          },
+          {
+            "label": "Sprint R2",
+            "race_type": "time",
+            "race_value": 60.0
+          }
+        ]
+      },
+      {
+        "track_id": 255,
+        "track_name": "Nürburgring Grand-Prix-Strecke — BES/WEC",
+        "month": 6,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Endurance",
+            "race_type": "time",
+            "race_value": 120.0
+          }
+        ]
+      },
+      {
+        "track_id": 345,
+        "track_name": "Barcelona GP",
+        "month": 7,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Endurance",
+            "race_type": "time",
+            "race_value": 120.0
+          }
+        ]
+      },
+      {
+        "track_id": 145,
+        "track_name": "Brands Hatch GP",
+        "month": 8,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Sprint R1",
+            "race_type": "time",
+            "race_value": 60.0
+          },
+          {
+            "label": "Sprint R2",
+            "race_type": "time",
+            "race_value": 60.0
+          }
+        ]
+      },
+      {
+        "track_id": 501,
+        "track_name": "Misano World Circuit Marco Simoncelli — Grand Prix",
+        "month": 9,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Sprint R1",
+            "race_type": "time",
+            "race_value": 60.0
+          },
+          {
+            "label": "Sprint R2",
+            "race_type": "time",
+            "race_value": 60.0
+          }
+        ]
+      },
+      {
+        "track_id": 390,
+        "track_name": "Hockenheim GP",
+        "month": 10,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Sprint R1",
+            "race_type": "time",
+            "race_value": 60.0
+          },
+          {
+            "label": "Sprint R2",
+            "race_type": "time",
+            "race_value": 60.0
+          }
+        ]
+      }
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Free Practice",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Late morning — 11:00",
+        "length_min": 60,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "Pre-Qualifying",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 60,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "european_le_mans_series",
+    "series_name": "European Le Mans Series",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "B",
+    "typical_rounds": 6,
+    "race_format": "Endurance",
+    "race_length_label": "4h",
+    "race_type": "time",
+    "race_value": 120.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 75000,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      26,
+      39,
+      40,
+      93,
+      128,
+      165
+    ],
+    "rounds": [
+      {
+        "track_id": 525,
+        "track_name": "Circuit de Spa-Francorchamps — Endurance",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 463,
+        "track_name": "Magny-Cours",
+        "month": 4,
+        "day": 17,
+        "is_substitute": true,
+        "substitute_for": "Circuit Paul Ricard"
+      },
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 5,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 345,
+        "track_name": "Barcelona GP",
+        "month": 7,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 266,
+        "track_name": "Imola",
+        "month": 8,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 509,
+        "track_name": "Algarve International Circuit — Grand Prix",
+        "month": 9,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 90,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 90,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "imsa_weathertech",
+    "series_name": "IMSA WeatherTech SportsCar Championship",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "A",
+    "typical_rounds": 11,
+    "race_format": "Mixed Sprint + Endurance",
+    "race_length_label": "2h 40m / 6h–24h",
+    "race_type": "time",
+    "race_value": 120.0,
+    "points_system_label": "IMSA",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 110000,
+    "champion_prize_usd": 200000,
+    "car_ids": [
+      26,
+      39,
+      40,
+      92,
+      93,
+      102,
+      109,
+      127,
+      132,
+      133,
+      144,
+      156,
+      159,
+      165,
+      168,
+      169,
+      170,
+      173,
+      174,
+      184,
+      185,
+      188,
+      194,
+      206,
+      212,
+      220
+    ],
+    "rounds": [
+      {
+        "track_id": 192,
+        "track_name": "Daytona Road",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Endurance Cup",
+            "race_type": "time",
+            "race_value": 180.0
+          }
+        ]
+      },
+      {
+        "track_id": 95,
+        "track_name": "Sebring International",
+        "month": 3,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Endurance Cup",
+            "race_type": "time",
+            "race_value": 180.0
+          }
+        ]
+      },
+      {
+        "track_id": 434,
+        "track_name": "Watkins Glen Boot",
+        "month": 4,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Endurance Cup",
+            "race_type": "time",
+            "race_value": 180.0
+          }
+        ]
+      },
+      {
+        "track_id": 127,
+        "track_name": "Road Atlanta",
+        "month": 5,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Endurance Cup",
+            "race_type": "time",
+            "race_value": 180.0
+          }
+        ]
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 6,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "2h40m Race",
+            "race_type": "time",
+            "race_value": 160.0
+          }
+        ]
+      },
+      {
+        "track_id": 586,
+        "track_name": "Laguna Seca",
+        "month": 7,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "100m Sprint",
+            "race_type": "time",
+            "race_value": 100.0
+          }
+        ]
+      },
+      {
+        "track_id": 179,
+        "track_name": "Long Beach Street Circuit",
+        "month": 8,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "100m Sprint",
+            "race_type": "time",
+            "race_value": 100.0
+          }
+        ]
+      },
+      {
+        "track_id": 144,
+        "track_name": "Canadian Tire Motorsports Park",
+        "month": 9,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "2h40m Race",
+            "race_type": "time",
+            "race_value": 160.0
+          }
+        ]
+      },
+      {
+        "track_id": 448,
+        "track_name": "Indianapolis Motor Speedway — Road Course",
+        "month": 10,
+        "day": 12,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_races": [
+          {
+            "label": "Endurance Cup",
+            "race_type": "time",
+            "race_value": 180.0
+          }
+        ]
+      }
+    ],
+    "active_years": [
+      2006,
+      2035
+    ],
+    "name_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2013,
+        "name": "American Le Mans Series (ALMS)"
+      },
+      {
+        "start_year": 2014,
+        "end_year": 2035,
+        "name": "IMSA WeatherTech SportsCar Championship"
+      }
+    ],
+    "car_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2022,
+        "car_ids": [
+          39,
+          92,
+          93,
+          102,
+          109,
+          127,
+          128,
+          132,
+          133,
+          144,
+          156
+        ],
+        "is_proxy": false
+      },
+      {
+        "start_year": 2023,
+        "end_year": 2035,
+        "car_ids": [
+          159,
+          168,
+          169,
+          170,
+          173,
+          174,
+          184,
+          185,
+          188,
+          194,
+          206,
+          212,
+          220,
+          128
+        ],
+        "is_proxy": false
+      }
+    ],
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 90,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 90,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "fia_wec",
+    "series_name": "FIA World Endurance Championship",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "A",
+    "typical_rounds": 8,
+    "race_format": "Endurance",
+    "race_length_label": "6h–24h",
+    "race_type": "time",
+    "race_value": 120.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 235000,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      26,
+      39,
+      40,
+      59,
+      92,
+      93,
+      98,
+      100,
+      102,
+      109,
+      127,
+      128,
+      159,
+      168,
+      169,
+      173,
+      174,
+      184,
+      185,
+      188,
+      196,
+      206,
+      212,
+      220
+    ],
+    "rounds": [
+      {
+        "track_id": 268,
+        "track_name": "Circuit des 24 Heures du Mans",
+        "month": 3,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null,
+        "weekend_schedule": [
+          {
+            "key": "fp1",
+            "label": "FP1",
+            "kind": "practice",
+            "day_offset": -3,
+            "tod": "Afternoon — 14:00",
+            "length_min": 90,
+            "skippable": true
+          },
+          {
+            "key": "q1",
+            "label": "Qualifying",
+            "kind": "qualifying",
+            "day_offset": -3,
+            "tod": "Sunset — 18:30",
+            "length_min": 30,
+            "cutoff": 8
+          },
+          {
+            "key": "fp2",
+            "label": "FP2 (Night)",
+            "kind": "practice",
+            "day_offset": -3,
+            "tod": "Night — 21:00",
+            "length_min": 60,
+            "skippable": true
+          },
+          {
+            "key": "fp3",
+            "label": "FP3",
+            "kind": "practice",
+            "day_offset": -2,
+            "tod": "Afternoon — 14:00",
+            "length_min": 90,
+            "skippable": true
+          },
+          {
+            "key": "hyperpole",
+            "label": "Hyperpole",
+            "kind": "qualifying",
+            "day_offset": -2,
+            "tod": "Sunset — 18:30",
+            "length_min": 30
+          },
+          {
+            "key": "fp4",
+            "label": "FP4 (Night)",
+            "kind": "practice",
+            "day_offset": -2,
+            "tod": "Night — 21:00",
+            "length_min": 60,
+            "skippable": true
+          },
+          {
+            "key": "race",
+            "label": "24h Race",
+            "kind": "race",
+            "day_offset": 0,
+            "tod": "Afternoon — 14:00"
+          }
+        ]
+      },
+      {
+        "track_id": 525,
+        "track_name": "Circuit de Spa-Francorchamps — Endurance",
+        "month": 4,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 444,
+        "track_name": "Fuji International Speedway — Grand Prix",
+        "month": 5,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 6,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 229,
+        "track_name": "Circuit of the Americas — Grand Prix",
+        "month": 7,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 212,
+        "track_name": "Interlagos",
+        "month": 9,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 266,
+        "track_name": "Imola",
+        "month": 10,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "active_years": [
+      2006,
+      2035
+    ],
+    "name_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2011,
+        "name": "Intercontinental Le Mans Cup"
+      },
+      {
+        "start_year": 2012,
+        "end_year": 2035,
+        "name": "FIA World Endurance Championship"
+      }
+    ],
+    "car_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2022,
+        "car_ids": [
+          39,
+          98,
+          100,
+          92,
+          93,
+          102,
+          109,
+          127,
+          128
+        ],
+        "is_proxy": false
+      },
+      {
+        "start_year": 2023,
+        "end_year": 2035,
+        "car_ids": [
+          159,
+          168,
+          169,
+          173,
+          174,
+          184,
+          185,
+          188,
+          196,
+          206,
+          212,
+          220,
+          128
+        ],
+        "is_proxy": false
+      }
+    ],
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 90,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 90,
+        "skippable": true
+      },
+      {
+        "key": "fp3",
+        "label": "FP3",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 60,
+        "skippable": true
+      },
+      {
+        "key": "q1",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 15,
+        "cutoff": 8
+      },
+      {
+        "key": "hyperpole",
+        "label": "Hyperpole",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 12
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "global"
+  },
+  {
+    "series_id": "fia_formula_2",
+    "series_name": "FIA Formula 2 Championship",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "A",
+    "typical_rounds": 10,
+    "race_format": "Doubleheader Sprint + Feature",
+    "race_length_label": "120 km / 170 km",
+    "race_type": "distance",
+    "race_value": 105.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 2200000,
+    "champion_prize_usd": 300000,
+    "active_years": [
+      2006,
+      2035
+    ],
+    "is_historic": false,
+    "name_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2016,
+        "name": "GP2 Series"
+      },
+      {
+        "start_year": 2017,
+        "end_year": 2035,
+        "name": "FIA Formula 2 Championship"
+      }
+    ],
+    "car_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2017,
+        "car_ids": [
+          105
+        ],
+        "is_proxy": true,
+        "proxy_note": "Proxy chassis for GP2 Series (Formula Renault 3.5)"
+      },
+      {
+        "start_year": 2018,
+        "end_year": 2035,
+        "car_ids": [
+          171,
+          172
+        ],
+        "is_proxy": true,
+        "proxy_note": "Proxy chassis for FIA Formula 2 (Super Formula SF23)"
+      }
+    ],
+    "car_ids": [
+      105,
+      171,
+      172
+    ],
+    "rounds": [
+      {
+        "track_id": 345,
+        "track_name": "Circuit de Barcelona-Catalunya — Grand Prix",
+        "month": 3,
+        "day": 15,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 266,
+        "track_name": "Autodromo Internazionale Enzo e Dino Ferrari — Grand Prix",
+        "month": 4,
+        "day": 19,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 179,
+        "track_name": "Long Beach Street Circuit",
+        "month": 5,
+        "day": 24,
+        "is_substitute": true,
+        "substitute_for": "Circuit de Monaco"
+      },
+      {
+        "track_id": 403,
+        "track_name": "Red Bull Ring — Grand Prix",
+        "month": 6,
+        "day": 28,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 341,
+        "track_name": "Silverstone Circuit — Grand Prix",
+        "month": 7,
+        "day": 12,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 413,
+        "track_name": "Hungaroring — Grand Prix",
+        "month": 7,
+        "day": 26,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 523,
+        "track_name": "Circuit de Spa-Francorchamps — Grand Prix Pits",
+        "month": 8,
+        "day": 30,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza — Grand Prix",
+        "month": 9,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 580,
+        "track_name": "Adelaide Street Circuit — Grand Prix",
+        "month": 10,
+        "day": 11,
+        "is_substitute": true,
+        "substitute_for": "Baku City Circuit"
+      },
+      {
+        "track_id": 509,
+        "track_name": "Algarve International Circuit — Grand Prix",
+        "month": 11,
+        "day": 22,
+        "is_substitute": true,
+        "substitute_for": "Yas Marina Circuit"
+      }
+    ],
+    "weekend_races": [
+      {
+        "label": "Sprint",
+        "race_type": "distance",
+        "race_value": 75.0
+      },
+      {
+        "label": "Feature",
+        "race_type": "distance",
+        "race_value": 105.0
+      }
+    ],
+    "default_race2_grid_mode": "reverse_top10",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Free Practice",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "global"
+  },
+  {
+    "series_id": "gp3_series",
+    "series_name": "GP3 Series",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "B",
+    "typical_rounds": 8,
+    "race_format": "Doubleheader Sprint + Feature",
+    "race_length_label": "100 km / 120 km",
+    "race_type": "distance",
+    "race_value": 75.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 750000,
+    "champion_prize_usd": 200000,
+    "active_years": [
+      2010,
+      2018
+    ],
+    "is_historic": false,
+    "name_eras": [
+      {
+        "start_year": 2010,
+        "end_year": 2018,
+        "name": "GP3 Series"
+      }
+    ],
+    "car_eras": [
+      {
+        "start_year": 2010,
+        "end_year": 2018,
+        "car_ids": [
+          106,
+          178
+        ],
+        "is_proxy": true,
+        "proxy_note": "Proxy chassis for GP3 Series (Dallara F3 / SF Lights)"
+      }
+    ],
+    "car_ids": [
+      106,
+      178
+    ],
+    "rounds": [
+      {
+        "track_id": 345,
+        "track_name": "Circuit de Barcelona-Catalunya — Grand Prix",
+        "month": 5,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 403,
+        "track_name": "Red Bull Ring — Grand Prix",
+        "month": 6,
+        "day": 21,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 341,
+        "track_name": "Silverstone Circuit — Grand Prix",
+        "month": 7,
+        "day": 5,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 390,
+        "track_name": "Hockenheimring Baden-Württemberg — Grand Prix",
+        "month": 7,
+        "day": 19,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 413,
+        "track_name": "Hungaroring — Grand Prix",
+        "month": 8,
+        "day": 2,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 523,
+        "track_name": "Circuit de Spa-Francorchamps — Grand Prix Pits",
+        "month": 8,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza — Grand Prix",
+        "month": 9,
+        "day": 6,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 509,
+        "track_name": "Algarve International Circuit — Grand Prix",
+        "month": 11,
+        "day": 15,
+        "is_substitute": true,
+        "substitute_for": "Yas Marina Circuit"
+      }
+    ],
+    "weekend_races": [
+      {
+        "label": "Feature",
+        "race_type": "distance",
+        "race_value": 75.0
+      },
+      {
+        "label": "Sprint",
+        "race_type": "distance",
+        "race_value": 62.0
+      }
+    ],
+    "default_race2_grid_mode": "reverse_top8",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Free Practice",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 30
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "formula_bmw_europe",
+    "series_name": "Formula BMW & Formula Abarth",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "D",
+    "typical_rounds": 8,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "25 min",
+    "race_type": "time",
+    "race_value": 25.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 250000,
+    "champion_prize_usd": 100000,
+    "active_years": [
+      2006,
+      2013
+    ],
+    "is_historic": false,
+    "name_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2007,
+        "name": "Formula BMW ADAC"
+      },
+      {
+        "start_year": 2008,
+        "end_year": 2010,
+        "name": "Formula BMW Europe"
+      },
+      {
+        "start_year": 2011,
+        "end_year": 2013,
+        "name": "Formula Abarth European Series"
+      }
+    ],
+    "car_eras": [
+      {
+        "start_year": 2006,
+        "end_year": 2013,
+        "car_ids": [
+          148
+        ],
+        "is_proxy": true,
+        "proxy_note": "Early-era proxy chassis for Formula BMW / Abarth (FIA F4)"
+      }
+    ],
+    "car_ids": [
+      148
+    ],
+    "rounds": [
+      {
+        "track_id": 345,
+        "track_name": "Circuit de Barcelona-Catalunya — Grand Prix",
+        "month": 4,
+        "day": 26,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 501,
+        "track_name": "Misano World Circuit Marco Simoncelli — Grand Prix",
+        "month": 5,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 473,
+        "track_name": "Circuito de Jerez - Ángel Nieto — Grand Prix",
+        "month": 6,
+        "day": 7,
+        "is_substitute": true,
+        "substitute_for": "Circuit de Valencia"
+      },
+      {
+        "track_id": 341,
+        "track_name": "Silverstone Circuit — Grand Prix",
+        "month": 7,
+        "day": 5,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 250,
+        "track_name": "Nürburgring Grand-Prix-Strecke — Grand Prix",
+        "month": 7,
+        "day": 19,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 390,
+        "track_name": "Hockenheimring Baden-Württemberg — Grand Prix",
+        "month": 8,
+        "day": 9,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 523,
+        "track_name": "Circuit de Spa-Francorchamps — Grand Prix Pits",
+        "month": 8,
+        "day": 30,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza — Grand Prix",
+        "month": 9,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "formula_regional_europe",
+    "series_name": "Formula Regional European Championship",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 8,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 650000,
+    "champion_prize_usd": 150000,
+    "active_years": [
+      2019,
+      2035
+    ],
+    "is_historic": false,
+    "name_eras": [
+      {
+        "start_year": 2019,
+        "end_year": 2020,
+        "name": "Formula Regional European Championship"
+      },
+      {
+        "start_year": 2021,
+        "end_year": 2025,
+        "name": "Formula Regional European Championship by Alpine (FRECA)"
+      },
+      {
+        "start_year": 2026,
+        "end_year": 2035,
+        "name": "FIA Formula Regional European Championship (FREC)"
+      }
+    ],
+    "car_eras": [
+      {
+        "start_year": 2019,
+        "end_year": 2035,
+        "car_ids": [
+          178,
+          106
+        ],
+        "is_proxy": true,
+        "proxy_note": "Proxy chassis for FRECA / FREC (Super Formula Lights / Dallara F3)"
+      }
+    ],
+    "car_ids": [
+      178,
+      106
+    ],
+    "rounds": [
+      {
+        "track_id": 266,
+        "track_name": "Autodromo Internazionale Enzo e Dino Ferrari — Grand Prix",
+        "month": 4,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 523,
+        "track_name": "Circuit de Spa-Francorchamps — Grand Prix Pits",
+        "month": 5,
+        "day": 25,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 485,
+        "track_name": "Circuit Zandvoort — Grand Prix",
+        "month": 6,
+        "day": 8,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 413,
+        "track_name": "Hungaroring — Grand Prix",
+        "month": 6,
+        "day": 22,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 463,
+        "track_name": "Circuit de Nevers Magny-Cours — Grand Prix",
+        "month": 7,
+        "day": 20,
+        "is_substitute": true,
+        "substitute_for": "Circuit Paul Ricard"
+      },
+      {
+        "track_id": 403,
+        "track_name": "Red Bull Ring — Grand Prix",
+        "month": 9,
+        "day": 7,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 345,
+        "track_name": "Circuit de Barcelona-Catalunya — Grand Prix",
+        "month": 9,
+        "day": 28,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza — Grand Prix",
+        "month": 10,
+        "day": 26,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "quali",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "FP1",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "fp2",
+        "label": "FP2",
+        "kind": "practice",
+        "day_offset": -2,
+        "tod": "Afternoon — 14:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "uk_europe"
+  },
+  {
+    "series_id": "historic_gp_1967",
+    "series_name": "Historic Grand Prix 1960s (Lotus 49 Era)",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 8,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "25 min",
+    "race_type": "time",
+    "race_value": 25.0,
+    "points_system_label": "Classic F1 1961",
+    "points_system_key": "classic_f1_1961",
+    "season_entry_fee_usd": 15000,
+    "champion_prize_usd": 0,
+    "active_years": [
+      1967,
+      2035
+    ],
+    "is_historic": true,
+    "name_eras": [
+      {
+        "start_year": 2004,
+        "end_year": 2012,
+        "name": "Goodwood Revival & Thoroughbred Grand Prix (1960s)"
+      },
+      {
+        "start_year": 2013,
+        "end_year": 2035,
+        "name": "Goodwood Revival Trophy — 1960s Grand Prix Masters"
+      }
+    ],
+    "car_eras": [
+      {
+        "start_year": 1960,
+        "end_year": 2035,
+        "car_ids": [
+          42
+        ],
+        "is_proxy": false
+      }
+    ],
+    "car_ids": [
+      42
+    ],
+    "rounds": [
+      {
+        "track_id": 532,
+        "track_name": "Thruxton Circuit",
+        "month": 4,
+        "day": 11,
+        "is_substitute": true,
+        "substitute_for": "Goodwood Motor Circuit"
+      },
+      {
+        "track_id": 185,
+        "track_name": "Oulton Park Circuit — Intl w/no Chicanes",
+        "month": 5,
+        "day": 2,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 145,
+        "track_name": "Brands Hatch GP",
+        "month": 5,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 242,
+        "track_name": "Autodromo Nazionale Monza — GP without chicanes",
+        "month": 6,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 524,
+        "track_name": "Circuit de Spa-Francorchamps — Classic Pits",
+        "month": 7,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 249,
+        "track_name": "Nürburgring Nordschleife — Industriefahrten",
+        "month": 8,
+        "day": 15,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 144,
+        "track_name": "Canadian Tire Motorsports Park",
+        "month": 9,
+        "day": 12,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 432,
+        "track_name": "Watkins Glen International — Classic",
+        "month": 10,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "global"
+  },
+  {
+    "series_id": "historic_gp_1979",
+    "series_name": "Historic Grand Prix 1970s (Lotus 79 Era)",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 7,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "25 min",
+    "race_type": "time",
+    "race_value": 25.0,
+    "points_system_label": "Classic F1 1961",
+    "points_system_key": "classic_f1_1961",
+    "season_entry_fee_usd": 18000,
+    "champion_prize_usd": 0,
+    "active_years": [
+      1978,
+      2035
+    ],
+    "is_historic": true,
+    "name_eras": [
+      {
+        "start_year": 2004,
+        "end_year": 2012,
+        "name": "FIA Historic Formula One Championship"
+      },
+      {
+        "start_year": 2013,
+        "end_year": 2035,
+        "name": "BOSS GP — Historic Formula 1 Class"
+      }
+    ],
+    "car_eras": [
+      {
+        "start_year": 1975,
+        "end_year": 2035,
+        "car_ids": [
+          25
+        ],
+        "is_proxy": false
+      }
+    ],
+    "car_ids": [
+      25
+    ],
+    "rounds": [
+      {
+        "track_id": 145,
+        "track_name": "Brands Hatch GP",
+        "month": 4,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 532,
+        "track_name": "Thruxton Circuit",
+        "month": 5,
+        "day": 16,
+        "is_substitute": true,
+        "substitute_for": "Goodwood Motor Circuit"
+      },
+      {
+        "track_id": 485,
+        "track_name": "Zandvoort",
+        "month": 6,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 239,
+        "track_name": "Monza",
+        "month": 7,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 390,
+        "track_name": "Hockenheim GP",
+        "month": 8,
+        "day": 22,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 524,
+        "track_name": "Circuit de Spa-Francorchamps — Classic Pits",
+        "month": 9,
+        "day": 19,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 435,
+        "track_name": "Watkins Glen International — Classic Boot",
+        "month": 10,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "global"
+  },
+  {
+    "series_id": "historic_imsa_classics",
+    "series_name": "IMSA & GT1 Historic Classics",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "C",
+    "typical_rounds": 7,
+    "race_format": "Single Feature",
+    "race_length_label": "45 min",
+    "race_type": "time",
+    "race_value": 45.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 18000,
+    "champion_prize_usd": 0,
+    "active_years": [
+      1988,
+      2035
+    ],
+    "is_historic": true,
+    "name_eras": [
+      {
+        "start_year": 1988,
+        "end_year": 2035,
+        "name": "IMSA & GT1 Historic Classics"
+      }
+    ],
+    "car_eras": [
+      {
+        "start_year": 1988,
+        "end_year": 2035,
+        "car_ids": [
+          76,
+          77,
+          64
+        ],
+        "is_proxy": false
+      }
+    ],
+    "car_ids": [
+      76,
+      77,
+      64
+    ],
+    "rounds": [
+      {
+        "track_id": 192,
+        "track_name": "Daytona International Speedway — Road Course",
+        "month": 3,
+        "day": 14,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 95,
+        "track_name": "Sebring International Raceway",
+        "month": 4,
+        "day": 11,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 586,
+        "track_name": "WeatherTech Raceway at Laguna Seca — Full Course",
+        "month": 5,
+        "day": 16,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 435,
+        "track_name": "Watkins Glen International — Classic Boot",
+        "month": 6,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America",
+        "month": 7,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 127,
+        "track_name": "Michelin Raceway Road Atlanta — Full Course",
+        "month": 9,
+        "day": 12,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 268,
+        "track_name": "Circuit des 24 Heures du Mans",
+        "month": 10,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 45,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Afternoon — 14:00",
+        "length_min": 20
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ],
+    "region": "north_america"
+  },
+  {
+    "series_id": "caterham_cup_europe",
+    "series_name": "Caterham Cup France / Europe",
+    "region": "uk_europe",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "R",
+    "typical_rounds": 6,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "25 min",
+    "race_type": "time",
+    "race_value": 25.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 4500,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      217,
+      218
+    ],
+    "rounds": [
+      {
+        "track_id": 463,
+        "track_name": "Circuit de Nevers Magny-Cours",
+        "month": 4,
+        "day": 19,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 489,
+        "track_name": "Circuit de Lédenon",
+        "month": 5,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 523,
+        "track_name": "Circuit de Spa-Francorchamps — Grand Prix",
+        "month": 6,
+        "day": 14,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 199,
+        "track_name": "Circuit Zolder — Grand Prix",
+        "month": 7,
+        "day": 19,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 515,
+        "track_name": "Circuito de Navarra — Speed Circuit",
+        "month": 9,
+        "day": 13,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 345,
+        "track_name": "Circuit de Barcelona-Catalunya — Grand Prix",
+        "month": 10,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ]
+  },
+  {
+    "series_id": "caterham_asia_pacific",
+    "series_name": "Caterham Asia-Pacific Cup",
+    "region": "asia_pacific",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "R",
+    "typical_rounds": 6,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "20 min",
+    "race_type": "time",
+    "race_value": 20.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 4000,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      217,
+      218
+    ],
+    "rounds": [
+      {
+        "track_id": 324,
+        "track_name": "Tsukuba Circuit — 2000 Full",
+        "month": 1,
+        "day": 18,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 166,
+        "track_name": "Okayama International Circuit — Full Course",
+        "month": 2,
+        "day": 8,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 444,
+        "track_name": "Fuji International Speedway — Grand Prix",
+        "month": 3,
+        "day": 1,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 152,
+        "track_name": "Phillip Island Circuit",
+        "month": 3,
+        "day": 22,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 439,
+        "track_name": "Winton Motor Raceway — National Circuit",
+        "month": 4,
+        "day": 12,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 202,
+        "track_name": "Oran Park Raceway — Grand Prix",
+        "month": 5,
+        "day": 10,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ]
+  },
+  {
+    "series_id": "japanese_mx5_roadster_cup",
+    "series_name": "Japanese Mazda Roadster Cup",
+    "region": "asia_pacific",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "R",
+    "typical_rounds": 5,
+    "race_format": "Single Sprint",
+    "race_length_label": "25 min",
+    "race_type": "time",
+    "race_value": 25.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 3500,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      34,
+      67
+    ],
+    "rounds": [
+      {
+        "track_id": 324,
+        "track_name": "Tsukuba Circuit — 2000 Full",
+        "month": 2,
+        "day": 22,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 166,
+        "track_name": "Okayama International Circuit — Full Course",
+        "month": 4,
+        "day": 26,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 195,
+        "track_name": "Mobility Resort Motegi — Grand Prix",
+        "month": 6,
+        "day": 21,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 444,
+        "track_name": "Fuji International Speedway — Grand Prix",
+        "month": 8,
+        "day": 23,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 168,
+        "track_name": "Suzuka International Racing Course — Grand Prix",
+        "month": 10,
+        "day": 25,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ]
+  },
+  {
+    "series_id": "european_mx5_clubsport",
+    "series_name": "European MX-5 Clubsport Cup",
+    "region": "uk_europe",
+    "discipline": "sports_car",
+    "sim_discipline": "Road",
+    "license_tier": "R",
+    "typical_rounds": 6,
+    "race_format": "Doubleheader Sprint",
+    "race_length_label": "25 min",
+    "race_type": "time",
+    "race_value": 25.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 4000,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      34,
+      67
+    ],
+    "rounds": [
+      {
+        "track_id": 485,
+        "track_name": "Circuit Zandvoort — Grand Prix",
+        "month": 4,
+        "day": 5,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 523,
+        "track_name": "Circuit de Spa-Francorchamps — Grand Prix",
+        "month": 5,
+        "day": 24,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 199,
+        "track_name": "Circuit Zolder — Grand Prix",
+        "month": 6,
+        "day": 28,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 449,
+        "track_name": "Motorsport Arena Oschersleben — Grand Prix",
+        "month": 8,
+        "day": 2,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 146,
+        "track_name": "Brands Hatch Circuit — Indy",
+        "month": 9,
+        "day": 20,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 390,
+        "track_name": "Hockenheimring Baden-Württemberg — Grand Prix",
+        "month": 10,
+        "day": 11,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ]
+  },
+  {
+    "series_id": "f1600_usa",
+    "series_name": "F1600 Championship Series (USA)",
+    "region": "north_america",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "R",
+    "typical_rounds": 6,
+    "race_format": "Tripleheader Sprint",
+    "race_length_label": "25 min",
+    "race_type": "time",
+    "race_value": 25.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 4000,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      163
+    ],
+    "rounds": [
+      {
+        "track_id": 352,
+        "track_name": "Lime Rock Park — Classic",
+        "month": 4,
+        "day": 26,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 434,
+        "track_name": "Watkins Glen International — Boot",
+        "month": 5,
+        "day": 31,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 154,
+        "track_name": "Mid-Ohio Sports Car Course — Chicane",
+        "month": 6,
+        "day": 28,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 465,
+        "track_name": "Virginia International Raceway — Full Course",
+        "month": 7,
+        "day": 26,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America — Full Course",
+        "month": 8,
+        "day": 30,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 220,
+        "track_name": "New Jersey Motorsports Park — Thunderbolt",
+        "month": 10,
+        "day": 4,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ]
+  },
+  {
+    "series_id": "f4_united_states",
+    "series_name": "F4 United States Championship",
+    "region": "north_america",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "D",
+    "typical_rounds": 6,
+    "race_format": "Tripleheader Sprint",
+    "race_length_label": "30 min",
+    "race_type": "time",
+    "race_value": 30.0,
+    "points_system_label": "Modern F1",
+    "points_system_key": "modern_f1",
+    "season_entry_fee_usd": 8500,
+    "champion_prize_usd": 15000,
+    "car_ids": [
+      148
+    ],
+    "rounds": [
+      {
+        "track_id": 95,
+        "track_name": "Sebring International Raceway — International",
+        "month": 3,
+        "day": 29,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 596,
+        "track_name": "Road America — Full Course",
+        "month": 5,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 153,
+        "track_name": "Mid-Ohio Sports Car Course — Full Course",
+        "month": 6,
+        "day": 21,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 220,
+        "track_name": "New Jersey Motorsports Park — Thunderbolt",
+        "month": 7,
+        "day": 26,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 465,
+        "track_name": "Virginia International Raceway — Full Course",
+        "month": 9,
+        "day": 27,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 229,
+        "track_name": "Circuit of the Americas — Grand Prix",
+        "month": 11,
+        "day": 1,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ]
+  },
+  {
+    "series_id": "australian_formula_ford",
+    "series_name": "Australian Formula Ford",
+    "region": "asia_pacific",
+    "discipline": "formula",
+    "sim_discipline": "Road",
+    "license_tier": "R",
+    "typical_rounds": 5,
+    "race_format": "Tripleheader Sprint",
+    "race_length_label": "20 min",
+    "race_type": "time",
+    "race_value": 20.0,
+    "points_system_label": "Club Top 20",
+    "points_system_key": "top20_club",
+    "season_entry_fee_usd": 3500,
+    "champion_prize_usd": 0,
+    "car_ids": [
+      163
+    ],
+    "rounds": [
+      {
+        "track_id": 152,
+        "track_name": "Phillip Island Circuit",
+        "month": 2,
+        "day": 15,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 443,
+        "track_name": "Sandown International Motor Raceway",
+        "month": 3,
+        "day": 15,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 439,
+        "track_name": "Winton Motor Raceway — National Circuit",
+        "month": 4,
+        "day": 19,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 202,
+        "track_name": "Oran Park Raceway — Grand Prix",
+        "month": 5,
+        "day": 17,
+        "is_substitute": false,
+        "substitute_for": null
+      },
+      {
+        "track_id": 219,
+        "track_name": "Mount Panorama Circuit — Bathurst",
+        "month": 6,
+        "day": 14,
+        "is_substitute": false,
+        "substitute_for": null
+      }
+    ],
+    "default_race2_grid_mode": "prev_results",
+    "weekend_schedule": [
+      {
+        "key": "fp1",
+        "label": "Practice",
+        "kind": "practice",
+        "day_offset": -1,
+        "tod": "Morning — 09:00",
+        "length_min": 30,
+        "skippable": true
+      },
+      {
+        "key": "quali",
+        "label": "Qualifying",
+        "kind": "qualifying",
+        "day_offset": -1,
+        "tod": "Late morning — 11:00",
+        "length_min": 15
+      },
+      {
+        "key": "race",
+        "label": "Race",
+        "kind": "race",
+        "day_offset": 0,
+        "tod": "Afternoon — 14:00"
+      }
+    ]
+  }
+]

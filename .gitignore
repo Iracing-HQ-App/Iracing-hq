@@ -1,0 +1,37 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Runtime & User Data
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+backups/
+paint_vault/
+asset_cache/
+samples/
+logs/
+*.log
+.env
+.env.local
+
+# Local Recordings & Working Exports
+CareerHQ_Walkthrough.webm
+drivers_list.csv
+missing_headshots.csv
+
+# OS & Editor Clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
