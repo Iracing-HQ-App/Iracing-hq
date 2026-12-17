@@ -2,6 +2,8 @@
 
 A local-first Pit-Wall **career, championship, and marquee-event manager** for **iRacing AI Racing** — featuring a living 2006–2026+ motorsport universe, authentic multi-day weekend formats, real historical weather, manufacturer-accurate grids, and local telemetry & pace tracking.
 
+> **A quick note on testing:** Testing has been limited so far, so some bits and pieces may not be properly working yet and will need further testing. I'm just sharing this in case it's useful to anyone who wants to try it — feedback and issues are very welcome.
+
 ---
 
 ## Table of Contents
