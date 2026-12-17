@@ -1,6 +1,6 @@
 # iRacing Career HQ
 
-An offline Pit-Wall **career, championship, and marquee-event manager** for **iRacing AI Racing** — featuring a living 2006–2026+ motorsport universe, authentic multi-day weekend formats, real historical weather, manufacturer-accurate grids, and local telemetry & pace tracking.
+A local-first Pit-Wall **career, championship, and marquee-event manager** for **iRacing AI Racing** — featuring a living 2006–2026+ motorsport universe, authentic multi-day weekend formats, real historical weather, manufacturer-accurate grids, and local telemetry & pace tracking.
 
 ---
 
@@ -60,7 +60,7 @@ When you open **Career HQ**, the **Home Command Center** shows your next upcomin
 
 ## How Career HQ Interfaces With iRacing
 
-Career HQ acts as your **offline pit-wall and season generator** — it **never** modifies iRacing game files or `skilldata.ini`:
+Career HQ acts as your **local-first pit-wall and season generator**. It runs on your own machine and writes only its own managed AI season and roster files (below); `skilldata.ini` is strictly read-only and it does not modify iRacing game files. An internet connection is needed for historical weather (via Open-Meteo) and for hot-linked car, track and driver images; the career itself is stored locally:
 
 1. **Read-Only Calibration (`skilldata.ini`):** Career HQ reads your `Documents\iRacing\skilldata.ini` strictly **read-only** to measure your pace per car and track and compute realistic AI skill spreads (`minSkill` / `maxSkill`) tailored to your speed.
 2. **Managed AI Season & Roster Generation:** When you click **Launch** on a Practice, Qualifying, Race, or Test session in Career HQ, it writes:
@@ -80,7 +80,7 @@ Career HQ acts as your **offline pit-wall and season generator** — it **never*
 Each championship and marquee event mirrors its real-world weekend format and historical weather:
 
 - **Multi-Session Weekends:**
-  - **Club & Feeder Series:** Practice + Qualifying + Single, Doubleheader, or Tripleheader sprints (with previous-results or reverse-grid Race 2/3 grids where applicable).
+  - **Club & Feeder Series:** Practice + Qualifying + Single, Doubleheader, or Tripleheader sprints.
   - **Grand Prix & Formula Series:** Multiple Practice sessions (`FP1 / FP2 / FP3`), **F1-style knockout qualifying (`Q1 / Q2 / Q3`)**, and Grand Prix distance races.
   - **Endurance & Iconic Events:** *Le Mans 24h* features Wednesday/Thursday Night Practices + Sunset Hyperpole; *Bathurst 1000* features Practice + Qualifying + Top 10 Shootout; *Indy 500* features Fast Friday, 4-Lap Qualifying, and Carb Day.
 - **Combined vs. Split Sittings:** Practice runs separately (calibrating AI pace for the weekend). For Qualifying and Race, you can choose **Combined (Q + Race in one sitting)** or **Split (Quali now → Race later)** so you can qualify in one sitting and return another day to race with the exact grid preserved.
@@ -94,6 +94,8 @@ Each championship and marquee event mirrors its real-world weekend format and hi
 - **Prerequisites:** Python **3.11+**, Node.js **18+**, and **iRacing** installed locally.
 1. Double-click **`start.bat`** (or run `.\start.bat` in PowerShell).
 2. On first run, `start.bat` automatically creates `.venv`, installs `requirements.txt`, installs & builds `frontend/`, and opens **Career HQ** in a standalone Edge/Chrome app window at `http://127.0.0.1:8000`.
+
+> **First-run troubleshooting:** You need Python **3.11+** and Node.js **18+** actually installed and on your PATH — check with `python --version` and `node --version`. Beware the Microsoft Store Python stub: `python` can appear to exist but fail when creating the virtual environment; install Python from python.org and tick "Add python.exe to PATH" if that happens. If a first install was interrupted, or things break after an update, delete the `.venv` folder and `frontend\dist`, then run `start.bat` again to do a clean setup.
 
 ### macOS (Development / UI & Career Management)
 > `pyirsdk` is Windows-only and automatically skipped on macOS via `requirements.txt`. All backend APIs, career simulation, calendar, marquee events, and UI features run natively on macOS.
@@ -131,3 +133,4 @@ Each championship and marquee event mirrors its real-world weekend format and hi
 
 - **Unofficial Community Tool:** iRacing Career HQ is an independent open-source project and is not affiliated with, endorsed by, or connected to iRacing.com Motorsport Simulations.
 - **License:** Released under the [GNU General Public License v3.0 (GPL-3.0)](LICENSE).
+- **Image credits:** Driver headshots are sourced from Wikimedia Commons and remain under their respective licences; car and track imagery is hot-linked from iRacing sources and remains the property of its respective owners. No affiliation or endorsement is implied.
